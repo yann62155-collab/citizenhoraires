@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="citizenhoraires"
+version="${version}"
+displayName="Citizen Horaires"
+authors="Ishawakiii"
+# Mod 100 % serveur : les joueurs n'ont pas besoin de l'installer.
+displayTest="IGNORE_SERVER_VERSION"
+description='''
+Whitelist automatique selon des horaires d'ouverture, expulsion des joueurs à la fermeture,
+MOTD dynamique (heure de fermeture / de réouverture) et liste de staff autorisé.
+Tout est modifiable à chaud par commande, sans redémarrage.
+'''
+
+[[mixins]]
+config="citizenhoraires.mixins.json"
+
+[[dependencies.citizenhoraires]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.215,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.citizenhoraires]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"
