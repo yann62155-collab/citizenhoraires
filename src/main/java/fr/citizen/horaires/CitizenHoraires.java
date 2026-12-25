@@ -42,7 +42,7 @@ public final class CitizenHoraires {
       NeoForge.EVENT_BUS.addListener(CitizenHoraires::onServeurArrete);
       NeoForge.EVENT_BUS.addListener(CitizenHoraires::onTick);
       NeoForge.EVENT_BUS.addListener(CitizenHoraires::onConnexion);
-      NeoForge.EVENT_BUS.addListener(e -> HoraireCommands.enregistrer(e.getDispatcher()));
+      NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.RegisterCommandsEvent e) -> HoraireCommands.enregistrer(e.getDispatcher()));
    }
 
    public static HoraireConfig config() {
